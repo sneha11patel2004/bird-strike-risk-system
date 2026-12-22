@@ -1,0 +1,9 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+input.mp4
+temp_*.jpg
+.DS_Store
